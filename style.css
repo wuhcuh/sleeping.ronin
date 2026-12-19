@@ -225,25 +225,34 @@ body {
 .sparkle-one {
   left: 375px;
   top: 195px;
-  width: 170px;
-  height: 195px;
+ width: 100px;
+  height: 115px;
 }
 
 .sparkle-two {
   left: 1260px;
-  top: 510px;
-  width: 180px;
-  height: 200px;
+  top: 610px;
+   width: 100px;
+  height: 115px;
+}
+
+.sparkle-three {
+  position: absolute;
+  top: 5px;
+  right: 55px;
+  width: 100px;
+  height: 115px;
 }
 
 .sparkle-four {
   position: absolute;
   left: 5px;
   bottom: 15px;
-  width: 140px;
-  height: 150px;
+  width: 100px;
+  height: 115px;
   object-fit: contain;
 }
+
 
 /* BOTTOM BARS */
 
