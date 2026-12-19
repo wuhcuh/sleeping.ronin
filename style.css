@@ -347,7 +347,20 @@ body {
   gap: 6px;
   margin-top: 12px;
 }
+/* LEFT BROWN BOX */
 
+.box {
+  position: absolute;
+  background: #ac8778;
+  border-radius: 62px;
+}
+
+.box-1 {
+  width: 352.4px;
+  height: 619px;
+  left: 81.5px;
+  top: 353px;
+}
 .control-row button {
   flex: 1;
 }
