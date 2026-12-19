@@ -458,11 +458,10 @@ body {
   left: 0;
   width: 1920px;
   height: 1080px;
-  object-fit: fill;
+  object-fit: cover;
   pointer-events: none;
   z-index: 0;
 }
-
 .overlay > * {
   z-index: 1;
 }
