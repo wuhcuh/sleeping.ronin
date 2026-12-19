@@ -450,4 +450,19 @@ body {
   flex: 1;
 }
 
+/* GLITTER BACKGROUND */
 
+.glitter-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1920px;
+  height: 1080px;
+  object-fit: fill;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.overlay > * {
+  z-index: 1;
+}
