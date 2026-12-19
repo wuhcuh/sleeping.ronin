@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,36 +10,37 @@
 </head>
 
 <body>
+
+  <!-- MAIN OVERLAY -->
   <main class="overlay">
 
-    <!-- CONTENT BOXES -->
-    <div class="box box-1"></div>
+    <!-- YOUTUBE VIDEO -->
+    <div class="youtube-container">
+      <iframe
+        src="https://www.youtube.com/embed/elesZw1dldM"
+        title="YouTube video player"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+    </div>
 
-<div class="youtube-container">
-  <iframe
-    src="https://www.youtube.com/embed/elesZw1dldM&t"
-    title="YouTube video player"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-</div>
-<!-- GAME 1 -->
-<div class="game-container game-1">
-  <iframe
-    src="https://gos.gg/r/901f66c0-fbb7-11f1-8c05-517b4ae5ac4e"
-    title="Game 1"
-    allowfullscreen>
-  </iframe>
-</div>
+    <!-- GAME 1 -->
+    <div class="game-container game-1">
+      <iframe
+        src="https://gos.gg/r/901f66c0-fbb7-11f1-8c05-517b4ae5ac4e"
+        title="Game 1"
+        allowfullscreen>
+      </iframe>
+    </div>
 
-<!-- GAME 2 -->
-<div class="game-container game-2">
-  <iframe
-    src="https://wos.gg/r/e954245b-d8b8-455b-b6f1-53d2dd444d35"
-    title="Game 2"
-    allowfullscreen>
-  </iframe>
-</div>
+    <!-- GAME 2 -->
+    <div class="game-container game-2">
+      <iframe
+        src="https://wos.gg/r/e954245b-d8b8-455b-b6f1-53d2dd444d35"
+        title="Game 2"
+        allowfullscreen>
+      </iframe>
+    </div>
 
     <!-- HEADER -->
     <img src="assets/ronin.png" class="avatar" alt="Ronin">
@@ -54,12 +56,12 @@
     <!-- SOCIAL LINKS -->
     <nav class="socials">
 
-      <a href="https://twitch.tv/ronin" target="_blank" class="social">
+      <a href="https://twitch.tv/ronin" target="_blank" rel="noopener noreferrer" class="social">
         <img src="assets/twitch.png" alt="Twitch">
         <span>twitch.tv/ronin</span>
       </a>
 
-      <a href="https://twitter.com/TryH4rddXD" target="_blank" class="social">
+      <a href="https://twitter.com/TryH4rddXD" target="_blank" rel="noopener noreferrer" class="social">
         <img src="assets/twitter.png" alt="Twitter">
         <span>twitter.com/TryH4rddXD</span>
       </a>
@@ -71,184 +73,244 @@
 
     <img src="assets/stars.png" class="sparkle sparkle-one" alt="">
     <img src="assets/stars.png" class="sparkle sparkle-two" alt="">
-<img src="assets/stars.png" class="sparkle sparkle-four" alt="">
+    <img src="assets/stars.png" class="sparkle sparkle-four" alt="">
 
-    <!-- BOTTOM BARS -->
+    <!-- COUNTDOWN TIMER -->
+    <div class="bottom-bar timer-bar">
 
-<!-- COUNTDOWN TIMER -->
-<div class="bottom-bar timer-bar">
-  <img src="assets/hourglass.png" class="bar-icon" alt="">
+      <img src="assets/hourglass.png" class="bar-icon" alt="">
 
-  <div class="bar-info">
-    <span class="bar-value" id="time-left">12:00:00</span>
-    <span class="bar-label">Subathon Time</span>
-  </div>
-</div>
+      <div class="bar-info">
+        <span class="bar-value" id="time-left">12:00:00</span>
+        <span class="bar-label">Subathon Time</span>
+      </div>
 
-<!-- SEAL -->
-<img src="assets/seal.png" class="viewer-seal" alt="">
+    </div>
 
-<!-- SUBSCRIBER COUNTER -->
-<div class="bottom-bar viewer-bar">
-  <img src="assets/human.png" class="bar-icon" alt="">
+    <!-- SEAL -->
+    <img src="assets/seal.png" class="viewer-seal" alt="">
 
-  <div class="bar-info">
-    <span class="bar-value" id="total-subs">0</span>
-    <span class="bar-label">Total Subs</span>
-  </div>
-</div>
+    <!-- SUBSCRIBER COUNTER -->
+    <div class="bottom-bar viewer-bar">
 
-<!-- SUBATHON CONTROLS -->
-<button class="control-toggle" id="control-toggle">
-  ⚙ CONTROLS
-</button>
+      <img src="assets/human.png" class="bar-icon" alt="">
 
-<aside class="control-panel" id="control-panel" hidden>
+      <div class="bar-info">
+        <span class="bar-value" id="total-subs">0</span>
+        <span class="bar-label">Total Subs</span>
+      </div>
 
-  <div class="control-title">
-    SUBATHON CONTROLS
-    <button id="close-controls">×</button>
-  </div>
+    </div>
 
-  <label>
-    Subscriber total
-    <input id="subs-input" type="number" min="0" value="0">
-  </label>
+  </main>
+  <!-- END MAIN OVERLAY -->
 
-  <button id="save-subs">Save subscriber total</button>
-<div class="control-row">
-  <button data-seconds="600" class="add-time">+ 10 min</button>
-  <button data-seconds="3600" class="add-time">+ 1 hour</button>
-  <button data-seconds="36000" class="add-time">+ 10 hours</button>
-</div>
 
- <div class="control-row">
-  <button data-seconds="60" class="remove-time">− 10 min</button>
-  <button data-seconds="1800" class="remove-time">− 30 min</button>
-  <button data-seconds="3600" class="remove-time">− 1 hour</button>
-</div>
+  <!-- SUBATHON CONTROLS -->
+  <button type="button" class="control-toggle" id="control-toggle">
+    ⚙ CONTROLS
+  </button>
 
-  <div class="control-row">
-    <button id="pause-timer">Pause</button>
-    <button id="resume-timer">Resume</button>
-  </div>
+  <aside class="control-panel" id="control-panel" hidden>
 
-</aside>
+    <div class="control-title">
+      SUBATHON CONTROLS
+      <button type="button" id="close-controls">×</button>
+    </div>
 
+    <!-- SUBSCRIBER SETTINGS -->
+    <label>
+      Subscriber total
+      <input id="subs-input" type="number" min="0" value="0">
+    </label>
+
+    <button type="button" id="save-subs">
+      Save subscriber total
+    </button>
+
+    <!-- ADD TIME -->
+    <div class="control-row">
+      <button type="button" data-seconds="600" class="add-time">+ 10 min</button>
+      <button type="button" data-seconds="3600" class="add-time">+ 1 hour</button>
+      <button type="button" data-seconds="36000" class="add-time">+ 10 hours</button>
+    </div>
+
+    <!-- REMOVE TIME -->
+    <div class="control-row">
+      <button type="button" data-seconds="600" class="remove-time">− 10 min</button>
+      <button type="button" data-seconds="1800" class="remove-time">− 30 min</button>
+      <button type="button" data-seconds="3600" class="remove-time">− 1 hour</button>
+    </div>
+
+    <!-- TIMER CONTROLS -->
+    <div class="control-row">
+      <button type="button" id="pause-timer">Pause</button>
+      <button type="button" id="resume-timer">Resume</button>
+    </div>
+
+  </aside>
+
+
+  <!-- JAVASCRIPT -->
   <script>
+
+    /* SUBATHON SETTINGS */
+
+    const SETTINGS = {
+      startingTimeSeconds: 12 * 60 * 60,
+      startingSubs: 0
+    };
+
+    const STORE_TIME = "subathonRemainingSeconds";
+    const STORE_SUBS = "subathonTotalSubs";
+
+
+    /* LOAD SAVED DATA */
+
+    const savedTime = localStorage.getItem(STORE_TIME);
+    const savedSubs = localStorage.getItem(STORE_SUBS);
+
+    let remaining = savedTime === null
+      ? SETTINGS.startingTimeSeconds
+      : Number(savedTime);
+
+    let totalSubs = savedSubs === null
+      ? SETTINGS.startingSubs
+      : Number(savedSubs);
+
+    if (!Number.isFinite(remaining) || remaining < 0) {
+      remaining = SETTINGS.startingTimeSeconds;
+    }
+
+    if (!Number.isFinite(totalSubs) || totalSubs < 0) {
+      totalSubs = SETTINGS.startingSubs;
+    }
+
+    let paused = false;
+
+
+    /* TIMER DISPLAY */
+
+    function formatTime(seconds) {
+      const s = Math.max(0, Math.floor(seconds));
+
+      const h = Math.floor(s / 3600);
+      const m = Math.floor((s % 3600) / 60);
+      const sec = s % 60;
+
+      return [h, m, sec]
+        .map(v => String(v).padStart(2, "0"))
+        .join(":");
+    }
+
+
+    /* UPDATE DISPLAY */
+
+    function renderTimer() {
+
+      document.getElementById("time-left").textContent =
+        formatTime(remaining);
+
+      document.getElementById("total-subs").textContent =
+        totalSubs.toLocaleString("en-US");
+
+      localStorage.setItem(STORE_TIME, String(remaining));
+      localStorage.setItem(STORE_SUBS, String(totalSubs));
+
+    }
+
+
+    /* COUNTDOWN */
+
+    setInterval(() => {
+
+      if (!paused && remaining > 0) {
+        remaining--;
+        renderTimer();
+      }
+
+    }, 1000);
+
+    renderTimer();
+
+
+    /* CONTROLS PANEL */
+
+    const panel = document.getElementById("control-panel");
+
+    document.getElementById("control-toggle").onclick = () => {
+      panel.hidden = false;
+    };
+
+    document.getElementById("close-controls").onclick = () => {
+      panel.hidden = true;
+    };
+
+
+    /* ADD TIME */
+
+    document.querySelectorAll(".add-time").forEach(button => {
+
+      button.onclick = () => {
+        remaining += Number(button.dataset.seconds);
+        renderTimer();
+      };
+
+    });
+
+
+    /* REMOVE TIME */
+
+    document.querySelectorAll(".remove-time").forEach(button => {
+
+      button.onclick = () => {
+
+        remaining = Math.max(
+          0,
+          remaining - Number(button.dataset.seconds)
+        );
+
+        renderTimer();
+
+      };
+
+    });
+
+
+    /* PAUSE AND RESUME */
+
+    document.getElementById("pause-timer").onclick = () => {
+      paused = true;
+    };
+
+    document.getElementById("resume-timer").onclick = () => {
+      paused = false;
+    };
+
+
+    /* SUBSCRIBER COUNTER */
+
+    document.getElementById("subs-input").value = totalSubs;
+
+    document.getElementById("save-subs").onclick = () => {
+
+      const value = Math.floor(
+        Number(document.getElementById("subs-input").value)
+      );
+
+      if (Number.isFinite(value) && value >= 0) {
+        totalSubs = value;
+        renderTimer();
+      }
+
+    };
+
+
+    /* OVERLAY RESIZING */
+
     function resizeOverlay() {
-/* ================= SUBATHON SETTINGS ================= */
 
-const SETTINGS = {
-  startingTimeSeconds: 12 * 60 * 60,
-  startingSubs: 0
-};
-
-const STORE_TIME = "subathonRemainingSeconds";
-const STORE_SUBS = "subathonTotalSubs";
-
-let remaining = Number(localStorage.getItem(STORE_TIME));
-let totalSubs = Number(localStorage.getItem(STORE_SUBS));
-
-if (!Number.isFinite(remaining) || remaining < 0) {
-  remaining = SETTINGS.startingTimeSeconds;
-}
-
-if (!Number.isFinite(totalSubs) || totalSubs < 0) {
-  totalSubs = SETTINGS.startingSubs;
-}
-
-let paused = false;
-
-function formatTime(seconds) {
-  const s = Math.max(0, Math.floor(seconds));
-  const h = Math.floor(s / 3600);
-  const m = Math.floor((s % 3600) / 60);
-  const sec = s % 60;
-
-  return [h, m, sec]
-    .map(v => String(v).padStart(2, "0"))
-    .join(":");
-}
-
-function renderTimer() {
-  document.getElementById("time-left").textContent =
-    formatTime(remaining);
-
-  document.getElementById("total-subs").textContent =
-    totalSubs.toLocaleString("en-US");
-
-  localStorage.setItem(STORE_TIME, String(remaining));
-  localStorage.setItem(STORE_SUBS, String(totalSubs));
-}
-
-setInterval(() => {
-  if (!paused && remaining > 0) {
-    remaining--;
-    renderTimer();
-  }
-}, 1000);
-
-renderTimer();
-
-/* CONTROLS PANEL */
-
-const panel = document.getElementById("control-panel");
-
-document.getElementById("control-toggle").onclick = () => {
-  panel.hidden = false;
-};
-
-document.getElementById("close-controls").onclick = () => {
-  panel.hidden = true;
-};
-
-/* ADD TIME */
-
-document.querySelectorAll(".add-time").forEach(button => {
-  button.onclick = () => {
-    remaining += Number(button.dataset.seconds);
-    renderTimer();
-  };
-});
-
-/* REMOVE TIME */
-
-document.querySelectorAll(".remove-time").forEach(button => {
-  button.onclick = () => {
-    remaining = Math.max(
-      0,
-      remaining - Number(button.dataset.seconds)
-    );
-    renderTimer();
-  };
-});
-
-/* PAUSE AND RESUME */
-
-document.getElementById("pause-timer").onclick = () => {
-  paused = true;
-};
-
-document.getElementById("resume-timer").onclick = () => {
-  paused = false;
-};
-
-/* SUBSCRIBER COUNTER */
-
-document.getElementById("subs-input").value = totalSubs;
-
-document.getElementById("save-subs").onclick = () => {
-  const value = Math.floor(
-    Number(document.getElementById("subs-input").value)
-  );
-
-  if (Number.isFinite(value) && value >= 0) {
-    totalSubs = value;
-    renderTimer();
-  }
-};
-      const overlay = document.querySelector('.overlay');
+      const overlay = document.querySelector(".overlay");
 
       const scale = Math.min(
         window.innerWidth / 1920,
@@ -256,10 +318,13 @@ document.getElementById("save-subs").onclick = () => {
       );
 
       overlay.style.transform = `scale(${scale})`;
+
     }
 
-    window.addEventListener('resize', resizeOverlay);
+    window.addEventListener("resize", resizeOverlay);
+
     resizeOverlay();
+
   </script>
 
 </body>
