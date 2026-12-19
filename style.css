@@ -33,7 +33,7 @@ body {
 
 .box {
   position: absolute;
-  background: #ac8778;
+  background: #857690;
   border-radius: 62px;
 }
 
@@ -253,7 +253,6 @@ body {
   object-fit: contain;
 }
 
-
 /* BOTTOM BARS */
 
 .bottom-bar {
@@ -284,9 +283,14 @@ body {
   margin-left: 20px;
 }
 
+.timer-bar .bar-icon {
+  transform: scale(3.3);
+  transform-origin: center;
+}
+ 
 .viewer-bar .bar-icon {
-  width: 72px;
-  height: 72px;
+  width: 120px;
+  height: 120px;
   margin-left: 38px;
 }
 .viewer-seal {
@@ -467,10 +471,14 @@ body {
   left: 0;
   width: 1920px;
   height: 1080px;
-  object-fit: cover;
+  object-fit: fill;
   pointer-events: none;
   z-index: 0;
 }
+
+/* Keep overlay contents above glitter */
+
 .overlay > * {
   z-index: 1;
 }
+
