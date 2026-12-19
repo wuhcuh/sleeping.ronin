@@ -391,7 +391,7 @@ body {
 
 .control-toggle {
   position: fixed;
-  right: autopx;
+  right: auto;
   left: 25px;
   bottom: 25px;
   z-index: 100;
@@ -478,7 +478,17 @@ body {
 
 /* Keep overlay contents above glitter */
 
-.overlay > * {
-  z-index: 1;
+.glitter-bg {
+  z-index: 0;
 }
 
+.youtube-container,
+.box,
+.game-container,
+.bottom-bar,
+.avatar,
+.socials,
+.control-toggle,
+.control-panel {
+  z-index: 2;
+}
