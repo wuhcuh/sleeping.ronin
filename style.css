@@ -469,8 +469,8 @@ body {
   position: absolute;
   top: 0;
   left: 0;
-  width: 1920px;
-  height: 1080px;
+  width: 2120px;
+  height: 1280px;
   object-fit: fill;
   pointer-events: none;
   z-index: 0;
