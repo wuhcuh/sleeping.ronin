@@ -463,7 +463,7 @@ body {
   flex: 1;
 }
 
-/* GLITTER BACKGROUND */
+/* STARS AND CLOUDS BACKGROUND */
 
 .glitter-bg {
   position: absolute;
@@ -476,10 +476,17 @@ body {
   z-index: 0;
 }
 
-/* Keep overlay contents above glitter */
+/* Keep overlay contents above the GIF */
 
-.glitter-bg {
-  z-index: 0;
+.youtube-container,
+.box,
+.game-container,
+.bottom-bar,
+.avatar,
+.socials,
+.control-toggle,
+.control-panel {
+  z-index: 2;
 }
 
 .youtube-container,
