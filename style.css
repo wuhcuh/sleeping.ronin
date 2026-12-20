@@ -475,6 +475,12 @@ body {
   pointer-events: none;
   z-index: 0;
 }
+.overlay {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+}
 /* Keep overlay contents above the GIF */
 
 .youtube-container,
